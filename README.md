@@ -12,7 +12,9 @@ Interest: single-cell / spatial transcriptomics, reproducible workflows, multi-o
 
 ### Featured Projects
 #### Project 1: Bulk-RNA Seq 
-
+### [Bulk RNA-seq Workflow: HFD vs Lean Mouse Tissues](https://github.com/Casey-ama-bioinformatics/REPO-NAME)
+End-to-end bulk RNA-seq workflow for 16 whole-blood and perivascular adipose (PVA) samples from HFD and lean mice, run in Docker. Covers QC (FastQC), adapter trimming (Trim Galore), quantification (STAR + featureCounts, or Salmon + tximport), differential expression with DESeq2 (batch-aware design), and visualization (PCA, heatmaps, MA and volcano plots, GO enrichment).
+`R` · `Docker` · `STAR` · `Salmon` · `DESeq2` · `clusterProfiler`
 #### Project 2: Single-RNA Seq 
 
 #### Project 3: Nextflow pipelines
