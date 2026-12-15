@@ -19,6 +19,11 @@ End-to-end bulk RNA-seq workflow for 16 whole-blood and perivascular adipose (PV
 #### Project 2: Single-RNA Seq 
 
 #### Project 3: Nextflow pipelines
+### [Bacterial Genome Assembly Pipeline](https://github.com/Casey-ama-bioinformatics/Bacterial-Genome-Assembly-Pipeline)
+Nextflow pipeline that assembles and annotates a bacterial genome from Nanopore and Illumina reads: Filtlong → Flye → Bowtie2/SAMtools → Pilon, with QC and evaluation by FastQC, QUAST, and BUSCO, and annotation by Prokka. Assembled *Alteromonas macleodii* into 1 contig (99.6% BUSCO completeness). Per-tool conda environments and stub-run testing.
+`Nextflow` · `Flye` · `Pilon` · `BUSCO` · `QUAST` · `Prokka` · `conda`
+
+### 
 
 
 ### Currently Working On
