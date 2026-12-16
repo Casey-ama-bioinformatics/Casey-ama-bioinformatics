@@ -21,6 +21,8 @@ Documented scRNA-seq workflow for ~6,000 aortoiliac cells from diabetic (db/db) 
 End-to-end bulk RNA-seq workflow for 16 whole-blood and perivascular adipose (PVA) samples from HFD and lean mice, run in Docker. Covers QC (FastQC), adapter trimming (Trim Galore), quantification (STAR + featureCounts, or Salmon + tximport), differential expression with DESeq2 (batch-aware design), and visualization (PCA, heatmaps, MA and volcano plots, GO enrichment).
 `R` · `Docker` · `STAR` · `Salmon` · `DESeq2` · `clusterProfiler`
 
+### Nexflow Pipeline Development 
+
 ### [RNA-seq Differential Expression Pipeline](https://github.com/Casey-ama-bioinformatics/RNAseq-differential-expression-pipeline)
 Nextflow pipeline for paired-end bulk RNA-seq: FastQC → STAR → MultiQC → VERSE → counts matrix, followed by an R Markdown analysis with DESeq2, fgsea, and DAVID enrichment. Applied to a TYK2 knockout study in iPSC-derived pancreatic islets, with results compared against the published findings.
 `Nextflow` · `STAR` · `DESeq2` · `fgsea` · `R Markdown`
