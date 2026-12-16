@@ -12,6 +12,11 @@ Interest: single-cell / spatial transcriptomics, reproducible workflows, multi-o
 - Infrastructure: Linux, Bash, Docker, Singularity, Git, Github
 
 ### Featured Projects
+
+### [Single-cell RNA-seq: Vascular and Immune Remodeling](https://github.com/Casey-ama-bioinformatics/scRNA-Sequencing-Workflow)
+Documented scRNA-seq workflow for ~6,000 aortoiliac cells from diabetic (db/db) vs wild-type mice (10x Genomics): empty-droplet removal, QC, clustering, marker-based cell type annotation, endothelial subclustering, differential expression, and GO enrichment. Co-authored manuscript under review. A second project profiles ~33,000 cells from perivascular fat, bone marrow, and blood to study neutrophil maturation in a high-fat-diet model.
+`R` · `Seurat` · `scRNA-seq` · `GO enrichment`
+
 ### [Bulk RNA-seq Workflow: HFD vs Lean Mouse Tissues](https://github.com/Casey-ama-bioinformatics/Bulk-RNA-Seq)
 End-to-end bulk RNA-seq workflow for 16 whole-blood and perivascular adipose (PVA) samples from HFD and lean mice, run in Docker. Covers QC (FastQC), adapter trimming (Trim Galore), quantification (STAR + featureCounts, or Salmon + tximport), differential expression with DESeq2 (batch-aware design), and visualization (PCA, heatmaps, MA and volcano plots, GO enrichment).
 `R` · `Docker` · `STAR` · `Salmon` · `DESeq2` · `clusterProfiler`
