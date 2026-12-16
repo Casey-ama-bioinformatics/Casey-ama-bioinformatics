@@ -14,7 +14,7 @@ Interest: single-cell / spatial transcriptomics, reproducible workflows, multi-o
 ### Featured Projects
 
 ### [Single-cell RNA-seq: Vascular and Immune Remodeling](https://github.com/Casey-ama-bioinformatics/scRNA-Sequencing-Workflow)
-Documented scRNA-seq workflow for ~6,000 aortoiliac cells from diabetic (db/db) vs wild-type mice (10x Genomics): empty-droplet removal, QC, clustering, marker-based cell type annotation, endothelial subclustering, differential expression, and GO enrichment. Co-authored manuscript under review. A second project profiles ~33,000 cells from perivascular fat, bone marrow, and blood to study neutrophil maturation in a high-fat-diet model.
+Documented scRNA-seq workflow for ~6,000 aortoiliac cells from diabetic (db/db) vs wild-type mice (10x Genomics): empty-droplet removal, QC, clustering, marker-based cell type annotation, endothelial subclustering, differential expression, and GO enrichment. Co-authored manuscript under review. 
 `R` · `Seurat` · `scRNA-seq` · `GO enrichment`
 
 ### [Bulk RNA-seq Workflow: HFD vs Lean Mouse Tissues](https://github.com/Casey-ama-bioinformatics/Bulk-RNA-Seq)
