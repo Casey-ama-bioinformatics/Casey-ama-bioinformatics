@@ -12,13 +12,14 @@ Interest: single-cell / spatial transcriptomics, reproducible workflows, multi-o
 - Infrastructure: Linux, Bash, Docker, Singularity, Git, Github
 
 ### Featured Projects
-#### Project 1:
 ### [Bulk RNA-seq Workflow: HFD vs Lean Mouse Tissues](https://github.com/Casey-ama-bioinformatics/Bulk-RNA-Seq)
 End-to-end bulk RNA-seq workflow for 16 whole-blood and perivascular adipose (PVA) samples from HFD and lean mice, run in Docker. Covers QC (FastQC), adapter trimming (Trim Galore), quantification (STAR + featureCounts, or Salmon + tximport), differential expression with DESeq2 (batch-aware design), and visualization (PCA, heatmaps, MA and volcano plots, GO enrichment).
 `R` · `Docker` · `STAR` · `Salmon` · `DESeq2` · `clusterProfiler`
-#### Project 2: Single-RNA Seq 
 
-#### Project 3: Nextflow pipelines
+### [RNA-seq Differential Expression Pipeline](https://github.com/Casey-ama-bioinformatics/RNAseq-differential-expression-pipeline)
+Nextflow pipeline for paired-end bulk RNA-seq: FastQC → STAR → MultiQC → VERSE → counts matrix, followed by an R Markdown analysis with DESeq2, fgsea, and DAVID enrichment. Applied to a TYK2 knockout study in iPSC-derived pancreatic islets, with results compared against the published findings.
+`Nextflow` · `STAR` · `DESeq2` · `fgsea` · `R Markdown`
+
 ### [Bacterial Genome Assembly Pipeline](https://github.com/Casey-ama-bioinformatics/Bacterial-Genome-Assembly-Pipeline)
 Nextflow pipeline that assembles and annotates a bacterial genome from Nanopore and Illumina reads: Filtlong → Flye → Bowtie2/SAMtools → Pilon, with QC and evaluation by FastQC, QUAST, and BUSCO, and annotation by Prokka. Assembled *Alteromonas macleodii* into 1 contig (99.6% BUSCO completeness). Per-tool conda environments and stub-run testing.
 `Nextflow` · `Flye` · `Pilon` · `BUSCO` · `QUAST` · `Prokka` · `conda`
